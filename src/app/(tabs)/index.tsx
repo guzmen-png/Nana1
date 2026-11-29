@@ -124,13 +124,20 @@ export default function CalendarScreen() {
           {dayPhotos.length > 0 ? (
             <PhotoGrid photos={dayPhotos} onPress={setOpenPhoto} />
           ) : (
-            <EmptyCopy title="사진이 없는 날" body="사진을 추가하거나, 아이폰 보관함에서 이 날짜에 찍은 사진을 불러오세요." />
+            <EmptyCopy
+              title="사진이 없는 날"
+              body={
+                Platform.OS === "web"
+                  ? "사진 추가로 이 날짜에 넣을 사진을 고르세요."
+                  : "사진을 추가하거나, 아이폰 보관함에서 이 날짜에 찍은 사진을 불러오세요."
+              }
+            />
           )}
         </View>
 
         {Platform.OS === "web" ? (
-          <T style={{ color: colors.muted, marginTop: 18, lineHeight: 20 }}>
-            아이폰 앱에서는 사진 보관함의 촬영일을 읽어 달력에 넣습니다. 웹에서 추가한 사진은 촬영 정보가 있으면 그 날짜에, 없으면 선택한 날짜에 들어갑니다.
+          <T style={[{ color: colors.muted, marginTop: 18, lineHeight: 20 }, { wordBreak: "keep-all" } as object]}>
+            아이폰에 직접 설치한 앱에서는 사진 보관함의 촬영일을 읽어 달력에 넣습니다. 여기서 추가한 사진은 촬영 정보가 있으면 그 날짜에, 없으면 선택한 날짜에 들어갑니다.
           </T>
         ) : null}
       </ScrollView>

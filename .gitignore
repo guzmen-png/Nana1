@@ -39,3 +39,7 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Mac app build output. The downloadable zip is release/Nana-mac.zip.
+/desktop/dist/
+/desktop/out/
