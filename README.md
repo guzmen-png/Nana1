@@ -4,9 +4,9 @@
 
 ## 맥북에서 실행
 
-Expo Go는 필요 없습니다. Apple Silicon과 Intel 맥 모두 `release/Nana-mac.zip` 안의 `Nana.app`으로 실행합니다.
+Expo Go는 필요 없습니다. [Nana-mac.zip](https://github.com/guzmen-png/Nana1/releases/download/nana-mac-1.0.0/Nana-mac.zip)을 받으면 됩니다. Apple Silicon과 Intel 맥 모두 같은 `Nana.app`으로 실행합니다.
 
-1. [Nana-mac.zip](release/Nana-mac.zip)을 받아 압축을 풉니다.
+1. [Nana-mac.zip](https://github.com/guzmen-png/Nana1/releases/download/nana-mac-1.0.0/Nana-mac.zip)을 받아 압축을 풉니다.
 2. `Nana.app`을 두 번 클릭합니다.
 3. "확인되지 않은 개발자"라고 나오면 `Nana.app`을 오른쪽 클릭하고 **열기**를 누른 뒤, 다시 **열기**를 누릅니다.
 4. 그래도 열리지 않으면 같은 폴더의 `열기.command`를 오른쪽 클릭해서 열거나, 터미널에서 압축을 푼 폴더로 이동해 아래를 실행합니다.
